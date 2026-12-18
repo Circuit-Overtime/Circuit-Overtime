@@ -12,6 +12,7 @@ that helps projects move from an interesting repository to a usable release.
 [![Portfolio](https://img.shields.io/badge/Portfolio-me.elixpo.com%2Fayushman-243b67?style=for-the-badge)](https://me.elixpo.com/ayushman)
 [![Research](https://img.shields.io/badge/Open_research-research.elixpo.com-3159a7?style=for-the-badge)](https://research.elixpo.com)
 [![Writing](https://img.shields.io/badge/Writing-LixBlogs-f15d42?style=for-the-badge)](https://blogs.elixpo.com/elixpohere)
+[![Debian](https://img.shields.io/badge/Debian-contributor-a80030?style=for-the-badge&logo=debian&logoColor=white)](https://contributors.debian.org/contributor/elixpo@salsa/)
 
 </div>
 
