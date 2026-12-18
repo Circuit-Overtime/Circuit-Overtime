@@ -2,7 +2,7 @@
 
 # Ayushman Bhattacharya
 
-### Developer Relations at [Myceli AI](https://myceli.ai) · Maintainer at [Pollinations.AI](https://github.com/pollinations) · GitHub Maintainer Advisory member · Founder of [Elixpo](https://github.com/elixpo)
+### Product Developer at [Myceli AI](https://myceli.ai) · Maintainer at [Pollinations.AI](https://github.com/pollinations) · GitHub Maintainer Advisory member · Founder of [Elixpo](https://github.com/elixpo)
 
 I build public developer infrastructure, autonomous-agent systems, operated
 open-source services, reproducible research, and the contribution machinery
