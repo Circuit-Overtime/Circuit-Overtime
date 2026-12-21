@@ -161,7 +161,7 @@ states, and credit connected to the people who did the work.
 - LinkedIn: **[linkedin.com/in/elixpo](https://www.linkedin.com/in/elixpo/)**
 - YouTube: **[@elixpo](https://youtube.com/@elixpo)**
 - Instagram: **[@elixpo_](https://www.instagram.com/elixpo_/)**
-- Email: **ayushman@myceli.ai**
+- Email: **ayushman@pollinations.ai**
 
 <div align="center">
 
